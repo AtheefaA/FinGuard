@@ -15,7 +15,7 @@
 **Predict · Explain · Simulate · Monitor**: an end-to-end credit risk intelligence platform.
 
 [**🚀 Live Demo**](https://finguard-credit-risk-ai.streamlit.app/) &nbsp;·&nbsp;
-[**🎬 Demo Video**](https://YOUR-VIDEO-LINK) &nbsp;·&nbsp;
+[**🎬 Demo Video**](https://drive.google.com/file/d/1fjs9W5pFwEobYI9R55a6OYmaUQSgzxJ4/view?usp=sharing) &nbsp;·&nbsp;
 [**🐞 Report a Bug**](https://github.com/AtheefaA/FinGuard/issues) &nbsp;·&nbsp;
 [**✨ Request a Feature**](https://github.com/AtheefaA/FinGuard/issues)
 
