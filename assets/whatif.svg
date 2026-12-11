@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Animated illustration of the What-If Simulator comparing a baseline and a scenario risk gauge">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0F2C"/><stop offset="1" stop-color="#170F42"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+    .needle { transform-box: view-box; animation: sweep 7s cubic-bezier(.22,.8,.24,1) infinite; }
+    .base .needle { transform-origin: 300px 250px; --to: 40deg; }
+    .scen .needle { transform-origin: 900px 250px; --to: -46deg; }
+    @keyframes sweep { 0% { transform: rotate(-90deg); } 25%, 85% { transform: rotate(var(--to)); } 100% { transform: rotate(-90deg); } }
+    .fill { animation: fill 7s cubic-bezier(.22,.8,.24,1) infinite; }
+    .base .fill { --len: 254; } .scen .fill { --len: 86; }
+    @keyframes fill { 0% { stroke-dasharray: 0 999; } 25%, 85% { stroke-dasharray: var(--len) 999; } 100% { stroke-dasharray: 0 999; } }
+    .fade { animation: fade 7s ease infinite; }
+    @keyframes fade { 0%, 18% { opacity: 0; } 30%, 85% { opacity: 1; } 100% { opacity: 0; } }
+    .arrow { animation: nudge 1.6s ease-in-out infinite; }
+    @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(10px); } }
+  </style>
+  <rect width="1200" height="380" rx="22" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="22" fill="none" stroke="#A78BFA" stroke-opacity="0.25"/>
+  <text x="40" y="44" font-size="15" font-weight="700" fill="#C4B5FD" letter-spacing="2">WHAT-IF RISK SIMULATOR</text>
+  <text x="1160" y="44" font-size="12" fill="#7479AE" text-anchor="end">illustration</text>
+
+  <!-- Baseline gauge -->
+  <g class="base">
+    <rect x="80" y="70" width="440" height="270" rx="20" fill="#FFFFFF" fill-opacity="0.04" stroke="#FB7185" stroke-opacity="0.45"/>
+    <text x="300" y="104" font-size="14" font-weight="700" fill="#A5A9D6" text-anchor="middle" letter-spacing="1.5">BASELINE CUSTOMER</text>
+    <path d="M188 250 A112 112 0 0 1 412 250" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="22"/>
+    <path d="M188 250 A112 112 0 0 1 244 153" fill="none" stroke="#34D399" stroke-opacity="0.28" stroke-width="22"/>
+    <path d="M244 153 A112 112 0 0 1 356 153" fill="none" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="22"/>
+    <path d="M356 153 A112 112 0 0 1 412 250" fill="none" stroke="#FB7185" stroke-opacity="0.28" stroke-width="22"/>
+    <path class="fill" d="M188 250 A112 112 0 0 1 412 250" fill="none" stroke="#FB7185" stroke-width="10" stroke-linecap="round"/>
+    <g class="needle"><path d="M297 250 L300 156 L303 250 Z" fill="#FFFFFF"/></g>
+    <circle cx="300" cy="250" r="10" fill="#FFFFFF"/>
+    <g class="fade">
+      <text x="300" y="300" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="middle">High risk</text>
+      <text x="300" y="324" font-size="13" fill="#FDA4AF" text-anchor="middle">above the decision threshold</text>
+    </g>
+  </g>
+
+  <!-- Arrow -->
+  <g class="arrow">
+    <path d="M556 205 H632" stroke="#C4B5FD" stroke-width="4" stroke-linecap="round"/>
+    <path d="M620 192 L640 205 L620 218" fill="none" stroke="#C4B5FD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="fade">
+    <rect x="532" y="232" width="136" height="34" rx="17" fill="#34D399" fill-opacity="0.14" stroke="#34D399"/>
+    <text x="600" y="254" font-size="14" font-weight="700" fill="#34D399" text-anchor="middle">▼ risk reduced</text>
+    <text x="600" y="164" font-size="12.5" fill="#A5A9D6" text-anchor="middle">utilization ↓ · late payments ↓</text>
+  </g>
+
+  <!-- Scenario gauge -->
+  <g class="scen">
+    <rect x="680" y="70" width="440" height="270" rx="20" fill="#FFFFFF" fill-opacity="0.04" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="900" y="104" font-size="14" font-weight="700" fill="#A5A9D6" text-anchor="middle" letter-spacing="1.5">WHAT-IF SCENARIO</text>
+    <path d="M788 250 A112 112 0 0 1 1012 250" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="22"/>
+    <path d="M788 250 A112 112 0 0 1 844 153" fill="none" stroke="#34D399" stroke-opacity="0.28" stroke-width="22"/>
+    <path d="M844 153 A112 112 0 0 1 956 153" fill="none" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="22"/>
+    <path d="M956 153 A112 112 0 0 1 1012 250" fill="none" stroke="#FB7185" stroke-opacity="0.28" stroke-width="22"/>
+    <path class="fill" d="M788 250 A112 112 0 0 1 1012 250" fill="none" stroke="#34D399" stroke-width="10" stroke-linecap="round"/>
+    <g class="needle"><path d="M897 250 L900 156 L903 250 Z" fill="#FFFFFF"/></g>
+    <circle cx="900" cy="250" r="10" fill="#FFFFFF"/>
+    <g class="fade">
+      <text x="900" y="300" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="middle">Low risk</text>
+      <text x="900" y="324" font-size="13" fill="#A7F3D0" text-anchor="middle">below half the threshold</text>
+    </g>
+  </g>
+</svg>

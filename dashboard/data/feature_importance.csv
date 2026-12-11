@@ -1,0 +1,11 @@
+Feature,Importance
+RevolvingUtilizationOfUnsecuredLines,0.3204074187571837
+NumberOfTimes90DaysLate,0.13894327457373737
+NumberOfTime30-59DaysPastDueNotWorse,0.12872179559128963
+DebtRatio,0.08641932600665093
+age,0.08228383162789113
+MonthlyIncome,0.06964023768288115
+NumberOfTime60-89DaysPastDueNotWorse,0.06959278582959232
+NumberOfOpenCreditLinesAndLoans,0.05849351095612366
+NumberRealEstateLoansOrLines,0.02802001550041378
+NumberOfDependents,0.017477803474236143

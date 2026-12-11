@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="FinGuard — AI-Powered Credit Risk Prediction and Monitoring">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B1F"/>
+      <stop offset="0.55" stop-color="#16104A"/>
+      <stop offset="1" stop-color="#0B1030"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#F0ABFC"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.6" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F0ABFC"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="frame"><rect width="1200" height="340" rx="26"/></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#A78BFA" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+    .orb1 { animation: drift1 14s ease-in-out infinite alternate; }
+    .orb2 { animation: drift2 18s ease-in-out infinite alternate; }
+    .orb3 { animation: drift1 22s ease-in-out infinite alternate-reverse; }
+    @keyframes drift1 { to { transform: translate(-70px, 40px) scale(1.15); } }
+    @keyframes drift2 { to { transform: translate(60px, -30px) scale(1.2); } }
+    .rise { opacity: 0; animation: rise .9s cubic-bezier(.22,.8,.24,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .d1 { animation-delay: .1s } .d2 { animation-delay: .35s } .d3 { animation-delay: .6s }
+    .c1 { animation-delay: .9s } .c2 { animation-delay: 1.05s } .c3 { animation-delay: 1.2s } .c4 { animation-delay: 1.35s } .c5 { animation-delay: 1.5s }
+    .shieldglow { animation: pulse 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0%,100% { opacity: .35; transform: scale(1); } 50% { opacity: .8; transform: scale(1.12); } }
+    .draw { stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw 6s ease-in-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 700; } 45%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -700; } }
+    .areafade { animation: areafade 6s ease-in-out infinite; }
+    @keyframes areafade { 0%, 20% { opacity: 0; } 50%, 80% { opacity: 1; } 100% { opacity: 0; } }
+    .bar { transform-box: fill-box; transform-origin: bottom; animation: bar 6s cubic-bezier(.22,.8,.24,1) infinite; }
+    @keyframes bar { 0% { transform: scaleY(0); } 30%, 85% { transform: scaleY(1); } 100% { transform: scaleY(0); } }
+    .b2 { animation-delay: .12s } .b3 { animation-delay: .24s } .b4 { animation-delay: .36s } .b5 { animation-delay: .48s } .b6 { animation-delay: .6s } .b7 { animation-delay: .72s }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 2s ease-out infinite; }
+    @keyframes ring { from { transform: scale(1); opacity: .8; } to { transform: scale(3.2); opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <circle class="orb1" cx="1030" cy="40" r="170" fill="#E879F9" opacity="0.35" filter="url(#blur)"/>
+    <circle class="orb2" cx="760" cy="330" r="150" fill="#38BDF8" opacity="0.25" filter="url(#blur)"/>
+    <circle class="orb3" cx="110" cy="10" r="200" fill="#7C3AED" opacity="0.45" filter="url(#blur)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="26" fill="none" stroke="#A78BFA" stroke-opacity="0.28"/>
+
+  <!-- Shield mark -->
+  <g transform="translate(64 86)"><g class="rise d1">
+    <circle class="shieldglow" cx="40" cy="44" r="44" fill="#7C3AED" filter="url(#glow)"/>
+    <path d="M40 2 L76 16 V44 C76 66 60 82 40 90 C20 82 4 66 4 44 V16 Z" fill="url(#shield)" stroke="#fff" stroke-opacity="0.35"/>
+    <path d="M24 46 L36 58 L58 34" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
+
+  <text class="rise d1" x="168" y="148" font-size="74" font-weight="800" fill="url(#title)" letter-spacing="-1.5">FinGuard</text>
+  <text class="rise d2" x="170" y="192" font-size="24" font-weight="600" fill="#DDD6FE">AI-Powered Credit Risk Prediction &amp; Monitoring</text>
+  <text class="rise d3" x="170" y="224" font-size="16" fill="#A5A9D6">Random Forest · Explainable AI · Real-time risk intelligence dashboard</text>
+
+  <!-- Chips -->
+  <g font-size="13.5" font-weight="600" fill="#C4B5FD">
+    <g class="rise c1"><rect x="170" y="252" width="132" height="32" rx="16" fill="#8B5CF6" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.35"/><text x="236" y="273" text-anchor="middle">Random Forest</text></g>
+    <g class="rise c2"><rect x="312" y="252" width="104" height="32" rx="16" fill="#8B5CF6" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.35"/><text x="364" y="273" text-anchor="middle">SHAP XAI</text></g>
+    <g class="rise c3"><rect x="426" y="252" width="134" height="32" rx="16" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.40"/><text x="493" y="273" text-anchor="middle" fill="#BAE6FD">What-If Simulator</text></g>
+    <g class="rise c4"><rect x="570" y="252" width="142" height="32" rx="16" fill="#E879F9" fill-opacity="0.14" stroke="#E879F9" stroke-opacity="0.40"/><text x="641" y="273" text-anchor="middle" fill="#F5D0FE">Drift Monitoring</text></g>
+    <g class="rise c5"><rect x="170" y="292" width="108" height="32" rx="16" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.40"/><text x="224" y="313" text-anchor="middle" fill="#A7F3D0">PDF Reports</text></g>
+    <g class="rise c5"><rect x="288" y="292" width="150" height="32" rx="16" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.40"/><text x="363" y="313" text-anchor="middle" fill="#FDE68A">Risk Segmentation</text></g>
+  </g>
+
+  <!-- Live chart card -->
+  <g transform="translate(790 58)">
+    <rect width="350" height="224" rx="20" fill="#FFFFFF" fill-opacity="0.05" stroke="#A78BFA" stroke-opacity="0.30"/>
+    <circle cx="26" cy="28" r="5" fill="#34D399"/>
+    <circle class="ring" cx="26" cy="28" r="5" fill="#34D399"/>
+    <text x="40" y="33" font-size="13" font-weight="700" fill="#A7F3D0">Model online</text>
+    <text x="324" y="33" font-size="12" fill="#7479AE" text-anchor="end">risk trend</text>
+    <g transform="translate(22 60)">
+      <path d="M0 140H306" stroke="#A78BFA" stroke-opacity="0.18"/>
+      <path d="M0 100H306M0 60H306M0 20H306" stroke="#A78BFA" stroke-opacity="0.08"/>
+      <g fill="#8B5CF6" fill-opacity="0.35">
+        <rect class="bar" x="8" y="96" width="26" height="44" rx="5"/>
+        <rect class="bar b2" x="52" y="80" width="26" height="60" rx="5"/>
+        <rect class="bar b3" x="96" y="104" width="26" height="36" rx="5"/>
+        <rect class="bar b4" x="140" y="70" width="26" height="70" rx="5"/>
+        <rect class="bar b5" x="184" y="88" width="26" height="52" rx="5"/>
+        <rect class="bar b6" x="228" y="58" width="26" height="82" rx="5"/>
+        <rect class="bar b7" x="272" y="76" width="26" height="64" rx="5"/>
+      </g>
+      <path class="areafade" d="M0 110 C40 96 60 62 100 70 S160 104 200 60 S260 22 306 34 V140 H0 Z" fill="url(#area)"/>
+      <path class="draw" d="M0 110 C40 96 60 62 100 70 S160 104 200 60 S260 22 306 34" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

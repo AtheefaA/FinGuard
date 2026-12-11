@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Animated illustration of Low, Medium and High risk customer segmentation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0F2C"/><stop offset="1" stop-color="#170F42"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+    .seg { fill: none; stroke-width: 34; transform-box: view-box; transform-origin: 230px 200px; transform: rotate(-90deg); animation: seg 8s cubic-bezier(.22,.8,.24,1) infinite; }
+    @keyframes seg { 0% { stroke-dasharray: 0 999; } 25%, 86% { stroke-dasharray: var(--len) 999; } 100% { stroke-dasharray: 0 999; } }
+    /* circumference 2*pi*110 = 691 ; shares 60 / 28 / 12 (illustrative) */
+    .low  { stroke: #34D399; --len: 412; }
+    .med  { stroke: #FBBF24; --len: 190; stroke-dashoffset: -415; animation-delay: .5s; }
+    .high { stroke: #FB7185; --len: 80;  stroke-dashoffset: -608; animation-delay: 1s; }
+    .card { opacity: 0; animation: card 8s cubic-bezier(.22,.8,.24,1) infinite; }
+    @keyframes card { 0% { opacity: 0; transform: translateX(20px); } 15%, 86% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+    .k2 { animation-delay: .25s } .k3 { animation-delay: .5s }
+    .hb { transform-box: fill-box; transform-origin: bottom; animation: hb 8s cubic-bezier(.22,.8,.24,1) infinite; }
+    @keyframes hb { 0% { transform: scaleY(0); } 25%, 86% { transform: scaleY(1); } 100% { transform: scaleY(0); } }
+  </style>
+  <rect width="1200" height="380" rx="22" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="22" fill="none" stroke="#A78BFA" stroke-opacity="0.25"/>
+  <text x="40" y="44" font-size="15" font-weight="700" fill="#C4B5FD" letter-spacing="2">CUSTOMER RISK SEGMENTATION</text>
+  <text x="1160" y="44" font-size="12" fill="#7479AE" text-anchor="end">illustration</text>
+
+  <circle cx="230" cy="200" r="110" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="34"/>
+  <circle class="seg low" cx="230" cy="200" r="110"/>
+  <circle class="seg med" cx="230" cy="200" r="110"/>
+  <circle class="seg high" cx="230" cy="200" r="110"/>
+  <text x="230" y="196" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">Portfolio</text>
+  <text x="230" y="220" font-size="13" fill="#A5A9D6" text-anchor="middle">scored by the model</text>
+
+  <!-- Segment cards -->
+  <g font-size="14">
+    <g class="card">
+      <rect x="420" y="86" width="330" height="76" rx="16" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.5"/>
+      <circle cx="448" cy="124" r="7" fill="#34D399"/>
+      <text x="466" y="119" font-size="17" font-weight="800" fill="#FFFFFF">Low Risk</text>
+      <text x="466" y="142" fill="#A7F3D0">probability below half the threshold</text>
+    </g>
+    <g class="card k2">
+      <rect x="420" y="174" width="330" height="76" rx="16" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.5"/>
+      <circle cx="448" cy="212" r="7" fill="#FBBF24"/>
+      <text x="466" y="207" font-size="17" font-weight="800" fill="#FFFFFF">Medium Risk</text>
+      <text x="466" y="230" fill="#FDE68A">approaching the decision threshold</text>
+    </g>
+    <g class="card k3">
+      <rect x="420" y="262" width="330" height="76" rx="16" fill="#FB7185" fill-opacity="0.10" stroke="#FB7185" stroke-opacity="0.5"/>
+      <circle cx="448" cy="300" r="7" fill="#FB7185"/>
+      <text x="466" y="295" font-size="17" font-weight="800" fill="#FFFFFF">High Risk</text>
+      <text x="466" y="318" fill="#FDA4AF">at or above the decision threshold</text>
+    </g>
+  </g>
+
+  <!-- Probability histogram -->
+  <g transform="translate(800 86)">
+    <text x="0" y="0" font-size="13" font-weight="700" fill="#A5A9D6">Probability distribution</text>
+    <path d="M0 240 H340" stroke="#A78BFA" stroke-opacity="0.3"/>
+    <g>
+      <rect class="hb" x="4"   y="70"  width="26" height="170" rx="4" fill="#34D399"/>
+      <rect class="hb" x="36"  y="40"  width="26" height="200" rx="4" fill="#34D399" style="animation-delay:.08s"/>
+      <rect class="hb" x="68"  y="90"  width="26" height="150" rx="4" fill="#34D399" style="animation-delay:.16s"/>
+      <rect class="hb" x="100" y="130" width="26" height="110" rx="4" fill="#FBBF24" style="animation-delay:.24s"/>
+      <rect class="hb" x="132" y="160" width="26" height="80"  rx="4" fill="#FBBF24" style="animation-delay:.32s"/>
+      <rect class="hb" x="164" y="182" width="26" height="58"  rx="4" fill="#FBBF24" style="animation-delay:.40s"/>
+      <rect class="hb" x="196" y="196" width="26" height="44"  rx="4" fill="#FB7185" style="animation-delay:.48s"/>
+      <rect class="hb" x="228" y="206" width="26" height="34"  rx="4" fill="#FB7185" style="animation-delay:.56s"/>
+      <rect class="hb" x="260" y="212" width="26" height="28"  rx="4" fill="#FB7185" style="animation-delay:.64s"/>
+      <rect class="hb" x="292" y="218" width="26" height="22"  rx="4" fill="#FB7185" style="animation-delay:.72s"/>
+    </g>
+    <path d="M97 24 V246" stroke="#FFFFFF" stroke-opacity="0.7" stroke-dasharray="4 4"/>
+    <path d="M193 24 V246" stroke="#FFFFFF" stroke-opacity="0.7" stroke-dasharray="4 4"/>
+    <text x="193" y="264" font-size="11.5" fill="#A5A9D6" text-anchor="middle">threshold</text>
+  </g>
+</svg>

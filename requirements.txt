@@ -1,0 +1,11 @@
+streamlit>=1.40
+pandas>=2.1
+numpy
+scikit-learn
+joblib
+shap
+plotly>=5.18
+matplotlib
+scipy
+reportlab
+pillow

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Animated illustration of SHAP feature contributions: red bars raise risk, green bars lower it">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0F2C"/><stop offset="1" stop-color="#170F42"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E11D48"/><stop offset="1" stop-color="#FB7185"/></linearGradient>
+    <linearGradient id="green" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+    .up, .down { animation: grow 7s cubic-bezier(.22,.8,.24,1) infinite; transform-box: view-box; transform-origin: 640px 0; }
+    @keyframes grow { 0% { transform: scaleX(0); } 22%, 86% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    .r1 { animation-delay: .0s } .r2 { animation-delay: .12s } .r3 { animation-delay: .24s } .r4 { animation-delay: .36s }
+    .r5 { animation-delay: .48s } .r6 { animation-delay: .6s } .r7 { animation-delay: .72s }
+    .lbl { animation: fade 7s ease infinite; }
+    @keyframes fade { 0%, 15% { opacity: 0; } 28%, 86% { opacity: 1; } 100% { opacity: 0; } }
+  </style>
+  <rect width="1200" height="420" rx="22" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="22" fill="none" stroke="#A78BFA" stroke-opacity="0.25"/>
+  <text x="40" y="44" font-size="15" font-weight="700" fill="#C4B5FD" letter-spacing="2">EXPLAINABLE AI · WHY THIS SCORE?</text>
+  <text x="1160" y="44" font-size="12" fill="#7479AE" text-anchor="end">illustration</text>
+
+  <g font-size="14" font-weight="600" fill="#DDE0FF" text-anchor="end">
+    <text x="420" y="99">Times 90+ days late</text>
+    <text x="420" y="143">Revolving utilization</text>
+    <text x="420" y="187">Times 30–59 days past due</text>
+    <text x="420" y="231">Age</text>
+    <text x="420" y="275">Monthly income</text>
+    <text x="420" y="319">Debt ratio</text>
+    <text x="420" y="363">Open credit lines</text>
+  </g>
+  <path d="M640 72 V378" stroke="#A5A9D6" stroke-opacity="0.45" stroke-dasharray="4 5"/>
+  <text x="640" y="400" font-size="12" fill="#7479AE" text-anchor="middle">model average</text>
+
+  <rect class="up r1" x="640" y="82" width="300" height="24" rx="7" fill="url(#red)"/>
+  <rect class="up r2" x="640" y="126" width="220" height="24" rx="7" fill="url(#red)"/>
+  <rect class="up r3" x="640" y="170" width="140" height="24" rx="7" fill="url(#red)"/>
+  <rect class="down r4" x="530" y="214" width="110" height="24" rx="7" fill="url(#green)"/>
+  <rect class="down r5" x="560" y="258" width="80" height="24" rx="7" fill="url(#green)"/>
+  <rect class="up r6" x="640" y="302" width="60" height="24" rx="7" fill="url(#red)"/>
+  <rect class="down r7" x="600" y="346" width="40" height="24" rx="7" fill="url(#green)"/>
+
+  <g class="lbl" font-size="13" font-weight="700">
+    <text x="952" y="99" fill="#FDA4AF">raises risk</text>
+    <text x="872" y="143" fill="#FDA4AF">raises risk</text>
+    <text x="518" y="231" fill="#A7F3D0" text-anchor="end">lowers risk</text>
+  </g>
+  <g transform="translate(980 330)" font-size="13" fill="#A5A9D6">
+    <rect width="14" height="14" rx="3" fill="#FB7185"/><text x="22" y="12">increases default risk</text>
+    <rect y="24" width="14" height="14" rx="3" fill="#34D399"/><text x="22" y="36">decreases default risk</text>
+  </g>
+</svg>
