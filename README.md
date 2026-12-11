@@ -278,7 +278,7 @@ FinGuard uses the **Give Me Some Credit** credit-scoring dataset (Kaggle). The t
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/FinGuard.git
+git clone https://github.com/AtheefaA/FinGuard
 cd FinGuard
 
 # 2. Create and activate a virtual environment
@@ -358,11 +358,11 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 ## 👨‍💻 Author
 
-**YOUR NAME**
+**SAJARATH ATHEEFA A**
 
-[![GitHub](https://img.shields.io/badge/GitHub-YOUR--USERNAME-181717?style=flat-square&logo=github)](https://github.com/YOUR-USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/YOUR-PROFILE)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![GitHub](https://img.shields.io/badge/GitHub-AtheefaA-181717?style=flat-square&logo=github)](https://github.com/AtheefaA)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)]({https://www.linkedin.com/in/sajarath-atheefa-a-aa3b212a1/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:atheefa1406@gmail.com)
 
 ## 🙏 Acknowledgements
 
