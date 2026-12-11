@@ -14,10 +14,10 @@
 
 **Predict · Explain · Simulate · Monitor**: an end-to-end credit risk intelligence platform.
 
-[**🚀 Live Demo**](https://YOUR-APP-NAME.streamlit.app) &nbsp;·&nbsp;
+[**🚀 Live Demo**](https://finguard-credit-risk-ai.streamlit.app/) &nbsp;·&nbsp;
 [**🎬 Demo Video**](https://YOUR-VIDEO-LINK) &nbsp;·&nbsp;
-[**🐞 Report a Bug**](https://github.com/YOUR-USERNAME/FinGuard/issues) &nbsp;·&nbsp;
-[**✨ Request a Feature**](https://github.com/YOUR-USERNAME/FinGuard/issues)
+[**🐞 Report a Bug**](https://github.com/AtheefaA/FinGuard/issues) &nbsp;·&nbsp;
+[**✨ Request a Feature**](https://github.com/AtheefaA/FinGuard/issues)
 
 </div>
 
